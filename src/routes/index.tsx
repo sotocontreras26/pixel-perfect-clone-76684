@@ -113,7 +113,7 @@ function Hero() {
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link to="/login" className="rounded-xl bg-primary px-6 py-3.5 font-semibold text-primary-foreground shadow-float transition hover:-translate-y-0.5">Iniciar sesión</Link>
-            <a href="#caracteristicas" className="rounded-xl border border-border bg-card px-6 py-3.5 font-semibold text-navy transition hover:border-primary/40">Conocer la plataforma</a>
+            <Link to="/demo" className="rounded-xl border border-border bg-card px-6 py-3.5 font-semibold text-navy transition hover:border-primary/40">Conocer la plataforma</Link>
           </div>
           <p className="mt-8 text-sm text-muted-foreground">Todo lo que necesitas para organizar tu jornada académica, en un solo lugar.</p>
         </Reveal>
