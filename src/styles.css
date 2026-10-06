@@ -166,4 +166,38 @@ h1,h2,h3,h4 { font-family: var(--font-display); letter-spacing: -0.02em; }
 }
 .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1); }
 .reveal.in { opacity: 1; transform: none; }
+.role-workspace {
+  --background: oklch(0.975 0.009 175);
+  --foreground: oklch(0.25 0.025 230);
+  --primary: oklch(0.46 0.105 180);
+  --primary-foreground: oklch(0.99 0 0);
+  --secondary: oklch(0.93 0.025 180);
+  --secondary-foreground: oklch(0.32 0.06 180);
+  --muted: oklch(0.95 0.012 180);
+  --muted-foreground: oklch(0.46 0.025 230);
+  --border: oklch(0.88 0.02 180);
+  --input: oklch(0.8 0.025 180);
+  --ring: oklch(0.46 0.105 180);
+  --success: oklch(0.43 0.12 155);
+  --accent: oklch(0.82 0.15 85);
+  --accent-foreground: oklch(0.35 0.07 65);
+}
+.dark .role-workspace {
+  --background: oklch(0.2 0.018 180);
+  --foreground: oklch(0.96 0.008 180);
+  --primary: oklch(0.76 0.11 175);
+  --primary-foreground: oklch(0.2 0.018 180);
+  --secondary: oklch(0.3 0.035 180);
+  --secondary-foreground: oklch(0.92 0.025 180);
+  --muted: oklch(0.28 0.018 180);
+  --muted-foreground: oklch(0.76 0.016 180);
+  --border: oklch(0.38 0.02 180);
+  --input: oklch(0.45 0.025 180);
+  --ring: oklch(0.76 0.11 175);
+  --success: oklch(0.76 0.12 155);
+  --accent: oklch(0.82 0.15 85);
+  --accent-foreground: oklch(0.94 0.06 85);
+  --navy: oklch(0.9 0.02 230);
+}
+.role-workspace h1, .role-workspace h2, .role-workspace h3, .role-workspace h4 { letter-spacing: 0; }
 @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } }
