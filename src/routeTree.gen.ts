@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as DemoRouteImport } from './routes/demo'
 import { Route as LoginRouteImport } from './routes/login'
+import { Route as EjemploRolRouteImport } from './routes/ejemplo.$rol'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -28,35 +29,44 @@ const LoginRoute = LoginRouteImport.update({
   path: '/login',
   getParentRoute: () => rootRouteImport,
 } as any)
+const EjemploRolRoute = EjemploRolRouteImport.update({
+  id: '/ejemplo/$rol',
+  path: '/ejemplo/$rol',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/demo': typeof DemoRoute
   '/login': typeof LoginRoute
+  '/ejemplo/$rol': typeof EjemploRolRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/demo': typeof DemoRoute
   '/login': typeof LoginRoute
+  '/ejemplo/$rol': typeof EjemploRolRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/demo': typeof DemoRoute
   '/login': typeof LoginRoute
+  '/ejemplo/$rol': typeof EjemploRolRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/demo' | '/login'
+  fullPaths: '/' | '/demo' | '/login' | '/ejemplo/$rol'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/demo' | '/login'
-  id: '__root__' | '/' | '/demo' | '/login'
+  to: '/' | '/demo' | '/login' | '/ejemplo/$rol'
+  id: '__root__' | '/' | '/demo' | '/login' | '/ejemplo/$rol'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   DemoRoute: typeof DemoRoute
   LoginRoute: typeof LoginRoute
+  EjemploRolRoute: typeof EjemploRolRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -82,6 +92,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LoginRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/ejemplo/$rol': {
+      id: '/ejemplo/$rol'
+      path: '/ejemplo/$rol'
+      fullPath: '/ejemplo/$rol'
+      preLoaderRoute: typeof EjemploRolRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -89,6 +106,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   DemoRoute: DemoRoute,
   LoginRoute: LoginRoute,
+  EjemploRolRoute: EjemploRolRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
