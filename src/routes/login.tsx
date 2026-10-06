@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { CalendarClock, ArrowLeft } from "lucide-react";
+import { Button } from "@/components/ui/button";
 
 export const Route = createFileRoute("/login")({
   head: () => ({
@@ -45,7 +46,19 @@ function Login() {
             <span className="text-sm font-medium">Contraseña</span>
             <input type="password" required placeholder="••••••••" className="w-full rounded-lg border border-input bg-card px-4 py-3 outline-none focus:ring-2 focus:ring-ring" />
           </label>
-          <button className="w-full rounded-lg bg-primary py-3 font-semibold text-primary-foreground transition hover:bg-primary/90">Ingresar</button>
+          <Button disabled className="h-12 w-full">Ingresar</Button>
+          <p className="text-sm text-muted-foreground">El acceso con cuentas reales todavía no está habilitado.</p>
+          <div className="border-t border-border pt-5">
+            <h3 className="font-semibold">Ver ejemplos por perfil</h3>
+            <p className="mt-1 text-sm text-muted-foreground">Datos ficticios · No necesitas correo ni contraseña.</p>
+            <div className="mt-3 grid gap-2">
+              {([['estudiante', 'Estudiante'], ['docente', 'Docente'], ['administrador', 'Administrador']] as const).map(([rol, label]) => (
+                <Button key={rol} asChild variant="outline" className="h-11 justify-between">
+                  <Link to="/ejemplo/$rol" params={{ rol }}>Ver como {label.toLowerCase()} <span aria-hidden="true">→</span></Link>
+                </Button>
+              ))}
+            </div>
+          </div>
         </form>
       </div>
     </div>
