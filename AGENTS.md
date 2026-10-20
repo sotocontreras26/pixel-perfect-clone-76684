@@ -10,3 +10,4 @@
 <!-- LOVABLE:END -->
 
 - Role previews live in a parameterized example route and use sample data with in-memory interactions; this keeps demonstrations separate from real authentication and persisted records.
+- Academic views share a single transcribed EPIIS schedule with course-group identities and source-page references; missing metadata stays unknown to avoid inventing institutional facts.
