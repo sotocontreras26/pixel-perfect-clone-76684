@@ -18,7 +18,7 @@ export function matchesCourse(c: (typeof cursos)[number], search: string, by = "
   if (!q) return true;
   if (by === "aula") return horarios.some(h => h.curso === c.id && matchesAula(h, q));
   const text = by === "docente" ? teacherName(c.docente) : by === "curso" ? `${c.nombre} ${c.codigo}` : `${c.nombre} ${c.codigo} ${teacherName(c.docente)}`;
-  return normalize(text).includes(q);
+  return normalize(text).includes(q) || (by === "todos" && horarios.some(h => h.curso === c.id && matchesAula(h, q)));
 }
 export const defaultTeacherId = docentes.find(d => d.nombre === "Rafael Ricardo Quispe Merma")?.id ?? "";
 export const previewSessions = horarios.filter(h => cursos.some(c => c.id === h.curso && c.ciclo === 5 && (c.grupo === "A" || c.grupo === "Único")));
