@@ -1,0 +1,3698 @@
+{
+  "cursos": [
+    {
+      "id": "AGG2-A",
+      "codigo": "AGG2",
+      "nombre": "Matemática básica",
+      "ciclo": 1,
+      "grupo": "A",
+      "docente": "",
+      "creditos": null,
+      "pagina": 2
+    },
+    {
+      "id": "AGG2-B",
+      "codigo": "AGG2",
+      "nombre": "Matemática básica",
+      "ciclo": 1,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 2
+    },
+    {
+      "id": "AGG3-Único",
+      "codigo": "AGG3",
+      "nombre": "Historia del perú y del mundo",
+      "ciclo": 1,
+      "grupo": "Único",
+      "docente": "",
+      "creditos": null,
+      "pagina": 2
+    },
+    {
+      "id": "AGG7-Único",
+      "codigo": "AGG7",
+      "nombre": "Psicología",
+      "ciclo": 1,
+      "grupo": "Único",
+      "docente": "",
+      "creditos": null,
+      "pagina": 2
+    },
+    {
+      "id": "AGG6-Único",
+      "codigo": "AGG6",
+      "nombre": "Filosofía y ética",
+      "ciclo": 1,
+      "grupo": "Único",
+      "docente": "",
+      "creditos": null,
+      "pagina": 2
+    },
+    {
+      "id": "AGG19-A",
+      "codigo": "AGG19",
+      "nombre": "Dibujo en ingeniería",
+      "ciclo": 1,
+      "grupo": "A",
+      "docente": "d1",
+      "creditos": null,
+      "pagina": 2
+    },
+    {
+      "id": "AGG19-B",
+      "codigo": "AGG19",
+      "nombre": "Dibujo en ingeniería",
+      "ciclo": 1,
+      "grupo": "B",
+      "docente": "d2",
+      "creditos": null,
+      "pagina": 2
+    },
+    {
+      "id": "AGG4-Único",
+      "codigo": "AGG4",
+      "nombre": "Geografía y recursos naturales",
+      "ciclo": 1,
+      "grupo": "Único",
+      "docente": "",
+      "creditos": null,
+      "pagina": 2
+    },
+    {
+      "id": "AIS11-A",
+      "codigo": "AIS11",
+      "nombre": "Introducción a la informática",
+      "ciclo": 1,
+      "grupo": "A",
+      "docente": "",
+      "creditos": null,
+      "pagina": 2
+    },
+    {
+      "id": "AIS11-B",
+      "codigo": "AIS11",
+      "nombre": "Introducción a la informática",
+      "ciclo": 1,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 2
+    },
+    {
+      "id": "AGG1-Único",
+      "codigo": "AGG1",
+      "nombre": "Lengua castellana y argumentación",
+      "ciclo": 1,
+      "grupo": "Único",
+      "docente": "",
+      "creditos": null,
+      "pagina": 2
+    },
+    {
+      "id": "AGG5-A",
+      "codigo": "AGG5",
+      "nombre": "Ecología y desarrollo sostenible",
+      "ciclo": 2,
+      "grupo": "A",
+      "docente": "",
+      "creditos": null,
+      "pagina": 3
+    },
+    {
+      "id": "AGG5-B",
+      "codigo": "AGG5",
+      "nombre": "Ecología y desarrollo sostenible",
+      "ciclo": 2,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 3
+    },
+    {
+      "id": "AIS23-A",
+      "codigo": "AIS23",
+      "nombre": "Liderazgo y habilidades sociales",
+      "ciclo": 2,
+      "grupo": "A",
+      "docente": "",
+      "creditos": null,
+      "pagina": 3
+    },
+    {
+      "id": "AIS23-B",
+      "codigo": "AIS23",
+      "nombre": "Liderazgo y habilidades sociales",
+      "ciclo": 2,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 3
+    },
+    {
+      "id": "AGG20-A",
+      "codigo": "AGG20",
+      "nombre": "Física i",
+      "ciclo": 2,
+      "grupo": "A",
+      "docente": "",
+      "creditos": null,
+      "pagina": 3
+    },
+    {
+      "id": "AGG20-B",
+      "codigo": "AGG20",
+      "nombre": "Física i",
+      "ciclo": 2,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 3
+    },
+    {
+      "id": "AIS21-A",
+      "codigo": "AIS21",
+      "nombre": "Análisis y diseño de sistemas de información",
+      "ciclo": 2,
+      "grupo": "A",
+      "docente": "d3",
+      "creditos": null,
+      "pagina": 3
+    },
+    {
+      "id": "AIS21-B",
+      "codigo": "AIS21",
+      "nombre": "Análisis y diseño de sistemas de información",
+      "ciclo": 2,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 3
+    },
+    {
+      "id": "AIS22-A",
+      "codigo": "AIS22",
+      "nombre": "Fundamentos de programación",
+      "ciclo": 2,
+      "grupo": "A",
+      "docente": "d4",
+      "creditos": null,
+      "pagina": 3
+    },
+    {
+      "id": "AIS22-B",
+      "codigo": "AIS22",
+      "nombre": "Fundamentos de programación",
+      "ciclo": 2,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 3
+    },
+    {
+      "id": "AGG23-A",
+      "codigo": "AGG23",
+      "nombre": "Cálculo diferencial",
+      "ciclo": 2,
+      "grupo": "A",
+      "docente": "",
+      "creditos": null,
+      "pagina": 3
+    },
+    {
+      "id": "AGG23-B",
+      "codigo": "AGG23",
+      "nombre": "Cálculo diferencial",
+      "ciclo": 2,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 3
+    },
+    {
+      "id": "AIS32-A",
+      "codigo": "AIS32",
+      "nombre": "Circuitos electrónicos",
+      "ciclo": 3,
+      "grupo": "A",
+      "docente": "d5",
+      "creditos": null,
+      "pagina": 4
+    },
+    {
+      "id": "AIS32-B",
+      "codigo": "AIS32",
+      "nombre": "Circuitos electrónicos",
+      "ciclo": 3,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 4
+    },
+    {
+      "id": "AGG22-A",
+      "codigo": "AGG22",
+      "nombre": "Inglés",
+      "ciclo": 3,
+      "grupo": "A",
+      "docente": "d6",
+      "creditos": null,
+      "pagina": 4
+    },
+    {
+      "id": "AGG22-B",
+      "codigo": "AGG22",
+      "nombre": "Inglés",
+      "ciclo": 3,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 4
+    },
+    {
+      "id": "AIS33-A",
+      "codigo": "AIS33",
+      "nombre": "Estructura de datos",
+      "ciclo": 3,
+      "grupo": "A",
+      "docente": "d7",
+      "creditos": null,
+      "pagina": 4
+    },
+    {
+      "id": "AIS33-B",
+      "codigo": "AIS33",
+      "nombre": "Estructura de datos",
+      "ciclo": 3,
+      "grupo": "B",
+      "docente": "d8",
+      "creditos": null,
+      "pagina": 4
+    },
+    {
+      "id": "AIS35-A",
+      "codigo": "AIS35",
+      "nombre": "Formulación de proyectos informáticos",
+      "ciclo": 3,
+      "grupo": "A",
+      "docente": "d9",
+      "creditos": null,
+      "pagina": 4
+    },
+    {
+      "id": "AIS35-B",
+      "codigo": "AIS35",
+      "nombre": "Formulación de proyectos informáticos",
+      "ciclo": 3,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 4
+    },
+    {
+      "id": "AIS34-A",
+      "codigo": "AIS34",
+      "nombre": "Base de datos i",
+      "ciclo": 3,
+      "grupo": "A",
+      "docente": "d10",
+      "creditos": null,
+      "pagina": 4
+    },
+    {
+      "id": "AIS34-B",
+      "codigo": "AIS34",
+      "nombre": "Base de datos i",
+      "ciclo": 3,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 4
+    },
+    {
+      "id": "AIS31-Único",
+      "codigo": "AIS31",
+      "nombre": "Matemática discreta i",
+      "ciclo": 3,
+      "grupo": "Único",
+      "docente": "",
+      "creditos": null,
+      "pagina": 4
+    },
+    {
+      "id": "AIS42-A",
+      "codigo": "AIS42",
+      "nombre": "Investigación de operaciones",
+      "ciclo": 4,
+      "grupo": "A",
+      "docente": "",
+      "creditos": null,
+      "pagina": 5
+    },
+    {
+      "id": "AIS42-B",
+      "codigo": "AIS42",
+      "nombre": "Investigación de operaciones",
+      "ciclo": 4,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 5
+    },
+    {
+      "id": "AIS43-Único",
+      "codigo": "AIS43",
+      "nombre": "Sistemas digitales",
+      "ciclo": 4,
+      "grupo": "Único",
+      "docente": "d5",
+      "creditos": null,
+      "pagina": 5
+    },
+    {
+      "id": "AIS41-A",
+      "codigo": "AIS41",
+      "nombre": "Matemática discreta ii",
+      "ciclo": 4,
+      "grupo": "A",
+      "docente": "",
+      "creditos": null,
+      "pagina": 5
+    },
+    {
+      "id": "AIS41-B",
+      "codigo": "AIS41",
+      "nombre": "Matemática discreta ii",
+      "ciclo": 4,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 5
+    },
+    {
+      "id": "AIS46-A",
+      "codigo": "AIS46",
+      "nombre": "Gestión de proyectos ágiles",
+      "ciclo": 4,
+      "grupo": "A",
+      "docente": "d6",
+      "creditos": null,
+      "pagina": 5
+    },
+    {
+      "id": "AIS46-B",
+      "codigo": "AIS46",
+      "nombre": "Gestión de proyectos ágiles",
+      "ciclo": 4,
+      "grupo": "B",
+      "docente": "d11",
+      "creditos": null,
+      "pagina": 5
+    },
+    {
+      "id": "AIS45-A",
+      "codigo": "AIS45",
+      "nombre": "Base de datos ii",
+      "ciclo": 4,
+      "grupo": "A",
+      "docente": "",
+      "creditos": null,
+      "pagina": 5
+    },
+    {
+      "id": "AIS45-B",
+      "codigo": "AIS45",
+      "nombre": "Base de datos ii",
+      "ciclo": 4,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 5
+    },
+    {
+      "id": "AIS44-A",
+      "codigo": "AIS44",
+      "nombre": "Programación orientada a objetos",
+      "ciclo": 4,
+      "grupo": "A",
+      "docente": "d12",
+      "creditos": null,
+      "pagina": 5
+    },
+    {
+      "id": "AIS44-B",
+      "codigo": "AIS44",
+      "nombre": "Programación orientada a objetos",
+      "ciclo": 4,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 5
+    },
+    {
+      "id": "AGG21-Único",
+      "codigo": "AGG21",
+      "nombre": "Estadística y probabilidades",
+      "ciclo": 5,
+      "grupo": "Único",
+      "docente": "",
+      "creditos": null,
+      "pagina": 6
+    },
+    {
+      "id": "AIS53-A",
+      "codigo": "AIS53",
+      "nombre": "Desarrollo de software i",
+      "ciclo": 5,
+      "grupo": "A",
+      "docente": "d8",
+      "creditos": null,
+      "pagina": 6
+    },
+    {
+      "id": "AIS53-B",
+      "codigo": "AIS53",
+      "nombre": "Desarrollo de software i",
+      "ciclo": 5,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 6
+    },
+    {
+      "id": "AIS52-A",
+      "codigo": "AIS52",
+      "nombre": "Incubadora de empresas tecnológicas",
+      "ciclo": 5,
+      "grupo": "A",
+      "docente": "d13",
+      "creditos": null,
+      "pagina": 6
+    },
+    {
+      "id": "AIS52-B",
+      "codigo": "AIS52",
+      "nombre": "Incubadora de empresas tecnológicas",
+      "ciclo": 5,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 6
+    },
+    {
+      "id": "AIS55-A",
+      "codigo": "AIS55",
+      "nombre": "Arquitectura del computador",
+      "ciclo": 5,
+      "grupo": "A",
+      "docente": "",
+      "creditos": null,
+      "pagina": 6
+    },
+    {
+      "id": "AIS55-B",
+      "codigo": "AIS55",
+      "nombre": "Arquitectura del computador",
+      "ciclo": 5,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 6
+    },
+    {
+      "id": "AIS54-A",
+      "codigo": "AIS54",
+      "nombre": "Análisis y complejidad de algoritmos",
+      "ciclo": 5,
+      "grupo": "A",
+      "docente": "",
+      "creditos": null,
+      "pagina": 6
+    },
+    {
+      "id": "AIS54-B",
+      "codigo": "AIS54",
+      "nombre": "Análisis y complejidad de algoritmos",
+      "ciclo": 5,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 6
+    },
+    {
+      "id": "AIS51-A",
+      "codigo": "AIS51",
+      "nombre": "Cálculo integral",
+      "ciclo": 5,
+      "grupo": "A",
+      "docente": "",
+      "creditos": null,
+      "pagina": 6
+    },
+    {
+      "id": "AIS51-B",
+      "codigo": "AIS51",
+      "nombre": "Cálculo integral",
+      "ciclo": 5,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 6
+    },
+    {
+      "id": "AIS65-A",
+      "codigo": "AIS65",
+      "nombre": "Ingeniería de software i",
+      "ciclo": 6,
+      "grupo": "A",
+      "docente": "d8",
+      "creditos": null,
+      "pagina": 7
+    },
+    {
+      "id": "AIS65-B",
+      "codigo": "AIS65",
+      "nombre": "Ingeniería de software i",
+      "ciclo": 6,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 7
+    },
+    {
+      "id": "AIS62-Único",
+      "codigo": "AIS62",
+      "nombre": "Estadística inferencial",
+      "ciclo": 6,
+      "grupo": "Único",
+      "docente": "",
+      "creditos": null,
+      "pagina": 7
+    },
+    {
+      "id": "AIS66-Único",
+      "codigo": "AIS66",
+      "nombre": "Sistemas operativos",
+      "ciclo": 6,
+      "grupo": "Único",
+      "docente": "",
+      "creditos": null,
+      "pagina": 7
+    },
+    {
+      "id": "AIS61-Único",
+      "codigo": "AIS61",
+      "nombre": "Álgebra lineal",
+      "ciclo": 6,
+      "grupo": "Único",
+      "docente": "",
+      "creditos": null,
+      "pagina": 7
+    },
+    {
+      "id": "AIS64-Único",
+      "codigo": "AIS64",
+      "nombre": "Desarrollo de software ii",
+      "ciclo": 6,
+      "grupo": "Único",
+      "docente": "d4",
+      "creditos": null,
+      "pagina": 7
+    },
+    {
+      "id": "AIS63-A",
+      "codigo": "AIS63",
+      "nombre": "Gerencia de proyectos de tecnologías de información",
+      "ciclo": 6,
+      "grupo": "A",
+      "docente": "d14",
+      "creditos": null,
+      "pagina": 7
+    },
+    {
+      "id": "AIS63-B",
+      "codigo": "AIS63",
+      "nombre": "Gerencia de proyectos de tecnologías de información",
+      "ciclo": 6,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 7
+    },
+    {
+      "id": "AIS75-A",
+      "codigo": "AIS75",
+      "nombre": "Redes de computadoras",
+      "ciclo": 7,
+      "grupo": "A",
+      "docente": "d12",
+      "creditos": null,
+      "pagina": 8
+    },
+    {
+      "id": "AIS75-B",
+      "codigo": "AIS75",
+      "nombre": "Redes de computadoras",
+      "ciclo": 7,
+      "grupo": "B",
+      "docente": "d11",
+      "creditos": null,
+      "pagina": 8
+    },
+    {
+      "id": "AIS76-A",
+      "codigo": "AIS76",
+      "nombre": "Robótica",
+      "ciclo": 7,
+      "grupo": "A",
+      "docente": "d5",
+      "creditos": null,
+      "pagina": 8
+    },
+    {
+      "id": "AIS77-B",
+      "codigo": "AIS77",
+      "nombre": "Redacción de artículos científicos",
+      "ciclo": 7,
+      "grupo": "B",
+      "docente": "d15",
+      "creditos": null,
+      "pagina": 8
+    },
+    {
+      "id": "AIS73-A",
+      "codigo": "AIS73",
+      "nombre": "Ingeniería de software ii",
+      "ciclo": 7,
+      "grupo": "A",
+      "docente": "d16",
+      "creditos": null,
+      "pagina": 8
+    },
+    {
+      "id": "AIS73-B",
+      "codigo": "AIS73",
+      "nombre": "Ingeniería de software ii",
+      "ciclo": 7,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 8
+    },
+    {
+      "id": "AIS74-A",
+      "codigo": "AIS74",
+      "nombre": "Minería de datos",
+      "ciclo": 7,
+      "grupo": "A",
+      "docente": "d10",
+      "creditos": null,
+      "pagina": 8
+    },
+    {
+      "id": "AIS74-B",
+      "codigo": "AIS74",
+      "nombre": "Minería de datos",
+      "ciclo": 7,
+      "grupo": "B",
+      "docente": "d16",
+      "creditos": null,
+      "pagina": 8
+    },
+    {
+      "id": "AIS72-A",
+      "codigo": "AIS72",
+      "nombre": "Simulación de sistemas",
+      "ciclo": 7,
+      "grupo": "A",
+      "docente": "d1",
+      "creditos": null,
+      "pagina": 8
+    },
+    {
+      "id": "AIS72-B",
+      "codigo": "AIS72",
+      "nombre": "Simulación de sistemas",
+      "ciclo": 7,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 8
+    },
+    {
+      "id": "AIS71-A",
+      "codigo": "AIS71",
+      "nombre": "Ecuaciones diferenciales",
+      "ciclo": 7,
+      "grupo": "A",
+      "docente": "",
+      "creditos": null,
+      "pagina": 8
+    },
+    {
+      "id": "AIS71-B",
+      "codigo": "AIS71",
+      "nombre": "Ecuaciones diferenciales",
+      "ciclo": 7,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 8
+    },
+    {
+      "id": "AIS86-Único",
+      "codigo": "AIS86",
+      "nombre": "Arquitectura del software",
+      "ciclo": 8,
+      "grupo": "Único",
+      "docente": "",
+      "creditos": null,
+      "pagina": 9
+    },
+    {
+      "id": "AIS87-A",
+      "codigo": "AIS87",
+      "nombre": "Calidad del software",
+      "ciclo": 8,
+      "grupo": "A",
+      "docente": "",
+      "creditos": null,
+      "pagina": 9
+    },
+    {
+      "id": "AIS87-B",
+      "codigo": "AIS87",
+      "nombre": "Calidad del software",
+      "ciclo": 8,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 9
+    },
+    {
+      "id": "AIS82-A",
+      "codigo": "AIS82",
+      "nombre": "Telecomunicaciones",
+      "ciclo": 8,
+      "grupo": "A",
+      "docente": "d15",
+      "creditos": null,
+      "pagina": 9
+    },
+    {
+      "id": "AIS82-B",
+      "codigo": "AIS82",
+      "nombre": "Telecomunicaciones",
+      "ciclo": 8,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 9
+    },
+    {
+      "id": "AIS82-C",
+      "codigo": "AIS82",
+      "nombre": "Telecomunicaciones",
+      "ciclo": 8,
+      "grupo": "C",
+      "docente": "",
+      "creditos": null,
+      "pagina": 9
+    },
+    {
+      "id": "AIS81-A",
+      "codigo": "AIS81",
+      "nombre": "Metodología de la investigación",
+      "ciclo": 8,
+      "grupo": "A",
+      "docente": "d3",
+      "creditos": null,
+      "pagina": 9
+    },
+    {
+      "id": "AIS81-B",
+      "codigo": "AIS81",
+      "nombre": "Metodología de la investigación",
+      "ciclo": 8,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 9
+    },
+    {
+      "id": "AIS85-A",
+      "codigo": "AIS85",
+      "nombre": "Fundamentos de inteligencia artificial",
+      "ciclo": 8,
+      "grupo": "A",
+      "docente": "d17",
+      "creditos": null,
+      "pagina": 9
+    },
+    {
+      "id": "AIS85-B",
+      "codigo": "AIS85",
+      "nombre": "Fundamentos de inteligencia artificial",
+      "ciclo": 8,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 9
+    },
+    {
+      "id": "AIS83-A",
+      "codigo": "AIS83",
+      "nombre": "Interacción humano computador",
+      "ciclo": 8,
+      "grupo": "A",
+      "docente": "",
+      "creditos": null,
+      "pagina": 9
+    },
+    {
+      "id": "AIS83-B",
+      "codigo": "AIS83",
+      "nombre": "Interacción humano computador",
+      "ciclo": 8,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 9
+    },
+    {
+      "id": "AIS84-A",
+      "codigo": "AIS84",
+      "nombre": "Comercio electrónico y marketing digital",
+      "ciclo": 8,
+      "grupo": "A",
+      "docente": "",
+      "creditos": null,
+      "pagina": 9
+    },
+    {
+      "id": "AIS84-B",
+      "codigo": "AIS84",
+      "nombre": "Comercio electrónico y marketing digital",
+      "ciclo": 8,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 9
+    },
+    {
+      "id": "ISA904-Único",
+      "codigo": "ISA904",
+      "nombre": "Programación paralela",
+      "ciclo": 9,
+      "grupo": "Único",
+      "docente": "",
+      "creditos": null,
+      "pagina": 10
+    },
+    {
+      "id": "ISA903-Único",
+      "codigo": "ISA903",
+      "nombre": "Inteligencia artificial i",
+      "ciclo": 9,
+      "grupo": "Único",
+      "docente": "d17",
+      "creditos": null,
+      "pagina": 10
+    },
+    {
+      "id": "ISA902-A",
+      "codigo": "ISA902",
+      "nombre": "Sistemas distribuidos",
+      "ciclo": 9,
+      "grupo": "A",
+      "docente": "d18",
+      "creditos": null,
+      "pagina": 10
+    },
+    {
+      "id": "ISA902-B",
+      "codigo": "ISA902",
+      "nombre": "Sistemas distribuidos",
+      "ciclo": 9,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 10
+    },
+    {
+      "id": "ISA901-Único",
+      "codigo": "ISA901",
+      "nombre": "Computación gráfica",
+      "ciclo": 9,
+      "grupo": "Único",
+      "docente": "d13",
+      "creditos": null,
+      "pagina": 10
+    },
+    {
+      "id": "ISAE05-Único",
+      "codigo": "ISAE05",
+      "nombre": "Interacción humano computador",
+      "ciclo": 9,
+      "grupo": "Único",
+      "docente": "d9",
+      "creditos": null,
+      "pagina": 10
+    },
+    {
+      "id": "ISAE06-Único",
+      "codigo": "ISAE06",
+      "nombre": "Programación de videojuegos",
+      "ciclo": 9,
+      "grupo": "Único",
+      "docente": "",
+      "creditos": null,
+      "pagina": 10
+    },
+    {
+      "id": "ISA905-A",
+      "codigo": "ISA905",
+      "nombre": "Metodología de la investigación científica",
+      "ciclo": 9,
+      "grupo": "A",
+      "docente": "",
+      "creditos": null,
+      "pagina": 10
+    },
+    {
+      "id": "ISA905-B",
+      "codigo": "ISA905",
+      "nombre": "Metodología de la investigación científica",
+      "ciclo": 9,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 10
+    },
+    {
+      "id": "ISA1004-A",
+      "codigo": "ISA1004",
+      "nombre": "Prácticas pre profesionales",
+      "ciclo": 10,
+      "grupo": "A",
+      "docente": "d19",
+      "creditos": null,
+      "pagina": 11
+    },
+    {
+      "id": "ISA1004-B",
+      "codigo": "ISA1004",
+      "nombre": "Prácticas pre profesionales",
+      "ciclo": 10,
+      "grupo": "B",
+      "docente": "",
+      "creditos": null,
+      "pagina": 11
+    },
+    {
+      "id": "ISAE09-Único",
+      "codigo": "ISAE09",
+      "nombre": "Trabajo de investigación",
+      "ciclo": 10,
+      "grupo": "Único",
+      "docente": "d2",
+      "creditos": null,
+      "pagina": 11
+    },
+    {
+      "id": "ISA1002-Único",
+      "codigo": "ISA1002",
+      "nombre": "Simulación de sistemas",
+      "ciclo": 10,
+      "grupo": "Único",
+      "docente": "",
+      "creditos": null,
+      "pagina": 11
+    },
+    {
+      "id": "ISAE07-Único",
+      "codigo": "ISAE07",
+      "nombre": "Gráficos y visión computacional",
+      "ciclo": 10,
+      "grupo": "Único",
+      "docente": "d6",
+      "creditos": null,
+      "pagina": 11
+    },
+    {
+      "id": "ISAE08-Único",
+      "codigo": "ISAE08",
+      "nombre": "Inteligencia artificial ii",
+      "ciclo": 10,
+      "grupo": "Único",
+      "docente": "d20",
+      "creditos": null,
+      "pagina": 11
+    },
+    {
+      "id": "ISA1003-Único",
+      "codigo": "ISA1003",
+      "nombre": "Seminario de tesis",
+      "ciclo": 10,
+      "grupo": "Único",
+      "docente": "d7",
+      "creditos": null,
+      "pagina": 11
+    },
+    {
+      "id": "ISA1001-Único",
+      "codigo": "ISA1001",
+      "nombre": "Comercio electrónico",
+      "ciclo": 10,
+      "grupo": "Único",
+      "docente": "d18",
+      "creditos": null,
+      "pagina": 11
+    },
+    {
+      "id": "TUTORIA-1",
+      "codigo": "TUTORÍA",
+      "nombre": "Tutoría",
+      "ciclo": 1,
+      "grupo": "Único",
+      "docente": "",
+      "creditos": null,
+      "pagina": 2
+    },
+    {
+      "id": "TUTORIA-2",
+      "codigo": "TUTORÍA",
+      "nombre": "Tutoría",
+      "ciclo": 2,
+      "grupo": "Único",
+      "docente": "",
+      "creditos": null,
+      "pagina": 3
+    },
+    {
+      "id": "TUTORIA-3",
+      "codigo": "TUTORÍA",
+      "nombre": "Tutoría",
+      "ciclo": 3,
+      "grupo": "Único",
+      "docente": "",
+      "creditos": null,
+      "pagina": 4
+    },
+    {
+      "id": "TUTORIA-4",
+      "codigo": "TUTORÍA",
+      "nombre": "Tutoría",
+      "ciclo": 4,
+      "grupo": "Único",
+      "docente": "",
+      "creditos": null,
+      "pagina": 5
+    },
+    {
+      "id": "TUTORIA-5",
+      "codigo": "TUTORÍA",
+      "nombre": "Tutoría",
+      "ciclo": 5,
+      "grupo": "Único",
+      "docente": "",
+      "creditos": null,
+      "pagina": 6
+    },
+    {
+      "id": "TUTORIA-6",
+      "codigo": "TUTORÍA",
+      "nombre": "Tutoría",
+      "ciclo": 6,
+      "grupo": "Único",
+      "docente": "",
+      "creditos": null,
+      "pagina": 7
+    },
+    {
+      "id": "TUTORIA-7",
+      "codigo": "TUTORÍA",
+      "nombre": "Tutoría",
+      "ciclo": 7,
+      "grupo": "Único",
+      "docente": "",
+      "creditos": null,
+      "pagina": 8
+    },
+    {
+      "id": "TUTORIA-8",
+      "codigo": "TUTORÍA",
+      "nombre": "Tutoría",
+      "ciclo": 8,
+      "grupo": "Único",
+      "docente": "",
+      "creditos": null,
+      "pagina": 9
+    },
+    {
+      "id": "TUTORIA-9",
+      "codigo": "TUTORÍA",
+      "nombre": "Tutoría",
+      "ciclo": 9,
+      "grupo": "Único",
+      "docente": "",
+      "creditos": null,
+      "pagina": 10
+    },
+    {
+      "id": "TUTORIA-10",
+      "codigo": "TUTORÍA",
+      "nombre": "Tutoría",
+      "ciclo": 10,
+      "grupo": "Único",
+      "docente": "",
+      "creditos": null,
+      "pagina": 11
+    }
+  ],
+  "horarios": [
+    {
+      "curso": "AGG2-A",
+      "dia": "Lunes",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Aula 103",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG2-A",
+      "dia": "Miércoles",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Aula 103",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG2-A",
+      "dia": "Viernes",
+      "inicio": "08:00",
+      "fin": "09:00",
+      "aula": "Aula 103",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG2-B",
+      "dia": "Lunes",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Aula 104",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG2-B",
+      "dia": "Miércoles",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Aula 104",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG2-B",
+      "dia": "Viernes",
+      "inicio": "08:00",
+      "fin": "09:00",
+      "aula": "Aula 104",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG3-Único",
+      "dia": "Martes",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Aula 104",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG3-Único",
+      "dia": "Viernes",
+      "inicio": "07:00",
+      "fin": "08:00",
+      "aula": "Aula 103",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG7-Único",
+      "dia": "Lunes",
+      "inicio": "09:00",
+      "fin": "10:00",
+      "aula": "Aula 104",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG7-Único",
+      "dia": "Jueves",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "Aula 104",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG6-Único",
+      "dia": "Lunes",
+      "inicio": "10:00",
+      "fin": "11:00",
+      "aula": "Aula 104",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG6-Único",
+      "dia": "Viernes",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Aula 104",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG19-A",
+      "dia": "Martes",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Lab. 206",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG19-A",
+      "dia": "Jueves",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Lab. 206",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG19-B",
+      "dia": "Martes",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Lab. 207",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG19-B",
+      "dia": "Jueves",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Lab. 207",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG4-Único",
+      "dia": "Miércoles",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Aula 104",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG4-Único",
+      "dia": "Viernes",
+      "inicio": "11:00",
+      "fin": "12:00",
+      "aula": "Aula 104",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS11-A",
+      "dia": "Lunes",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "Lab. 306",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS11-A",
+      "dia": "Miércoles",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "Lab. 306",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS11-A",
+      "dia": "Viernes",
+      "inicio": "12:00",
+      "fin": "13:00",
+      "aula": "Lab. 304",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS11-B",
+      "dia": "Lunes",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "Lab. 401",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS11-B",
+      "dia": "Miércoles",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "Lab. 401",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS11-B",
+      "dia": "Viernes",
+      "inicio": "12:00",
+      "fin": "13:00",
+      "aula": "Lab. 401",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG1-Único",
+      "dia": "Martes",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Aula 103",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG1-Único",
+      "dia": "Jueves",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Aula 105",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG5-A",
+      "dia": "Martes",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Aula 103",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG5-A",
+      "dia": "Jueves",
+      "inicio": "09:00",
+      "fin": "10:00",
+      "aula": "Aula 105",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG5-B",
+      "dia": "Martes",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Aula 105",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG5-B",
+      "dia": "Jueves",
+      "inicio": "09:00",
+      "fin": "10:00",
+      "aula": "Aula 104",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS23-A",
+      "dia": "Lunes",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Lab. 207",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS23-A",
+      "dia": "Miércoles",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Aula 105",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS23-A",
+      "dia": "Jueves",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 207",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS23-B",
+      "dia": "Lunes",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Aula 105",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS23-B",
+      "dia": "Miércoles",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Lab. 207",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS23-B",
+      "dia": "Jueves",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 305",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG20-A",
+      "dia": "Martes",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Aula 105",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG20-A",
+      "dia": "Jueves",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Aula 105",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG20-A",
+      "dia": "Viernes",
+      "inicio": "15:00",
+      "fin": "17:00",
+      "aula": "Aula 105",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG20-B",
+      "dia": "Martes",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Aula 104",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG20-B",
+      "dia": "Jueves",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Aula 104",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG20-B",
+      "dia": "Viernes",
+      "inicio": "15:00",
+      "fin": "17:00",
+      "aula": "Aula 104",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS21-A",
+      "dia": "Lunes",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 206",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS21-A",
+      "dia": "Miércoles",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 206",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS21-A",
+      "dia": "Viernes",
+      "inicio": "17:00",
+      "fin": "18:00",
+      "aula": "Lab. 206",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS21-B",
+      "dia": "Lunes",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 207",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS21-B",
+      "dia": "Miércoles",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 207",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS21-B",
+      "dia": "Viernes",
+      "inicio": "17:00",
+      "fin": "18:00",
+      "aula": "Lab. 207",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS22-A",
+      "dia": "Lunes",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Lab. 207",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS22-A",
+      "dia": "Miércoles",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Lab. 207",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS22-A",
+      "dia": "Viernes",
+      "inicio": "14:00",
+      "fin": "15:00",
+      "aula": "Lab. 207",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS22-B",
+      "dia": "Lunes",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Lab. 208",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS22-B",
+      "dia": "Miércoles",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Lab. 208",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS22-B",
+      "dia": "Viernes",
+      "inicio": "14:00",
+      "fin": "15:00",
+      "aula": "Lab. 208",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG23-A",
+      "dia": "Martes",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Aula 104",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG23-A",
+      "dia": "Jueves",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Aula 104",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG23-A",
+      "dia": "Viernes",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Aula 104",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG23-B",
+      "dia": "Martes",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Aula 105",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG23-B",
+      "dia": "Jueves",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Aula 105",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG23-B",
+      "dia": "Viernes",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Aula 105",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS32-A",
+      "dia": "Lunes",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Lab. 303",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS32-A",
+      "dia": "Miércoles",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Lab. 305",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS32-A",
+      "dia": "Viernes",
+      "inicio": "07:00",
+      "fin": "08:00",
+      "aula": "Lab. 303",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS32-B",
+      "dia": "Lunes",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Lab. 401",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS32-B",
+      "dia": "Miércoles",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Lab. 303",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS32-B",
+      "dia": "Viernes",
+      "inicio": "07:00",
+      "fin": "08:00",
+      "aula": "Lab. 206",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG22-A",
+      "dia": "Martes",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Aula 103",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG22-A",
+      "dia": "Jueves",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Aula 103",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG22-B",
+      "dia": "Martes",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Aula 105",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG22-B",
+      "dia": "Jueves",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Aula 105",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS33-A",
+      "dia": "Lunes",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Lab. 207",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS33-A",
+      "dia": "Miércoles",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Lab. 207",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS33-A",
+      "dia": "Viernes",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Lab. 207",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS33-B",
+      "dia": "Lunes",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Lab. 208",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS33-B",
+      "dia": "Miércoles",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Lab. 208",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS33-B",
+      "dia": "Viernes",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Lab. 208",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS35-A",
+      "dia": "Martes",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Lab. 208",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS35-A",
+      "dia": "Jueves",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Lab. 208",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS35-B",
+      "dia": "Martes",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Lab. 401",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS35-B",
+      "dia": "Jueves",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Aula 103",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS34-A",
+      "dia": "Lunes",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "Lab. 207",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS34-A",
+      "dia": "Miércoles",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "Lab. 207",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS34-A",
+      "dia": "Viernes",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "Lab. 207",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS34-B",
+      "dia": "Lunes",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "Lab. 208",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS34-B",
+      "dia": "Miércoles",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "Lab. 208",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS34-B",
+      "dia": "Viernes",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "Lab. 208",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS31-Único",
+      "dia": "Lunes",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Aula 104",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS31-Único",
+      "dia": "Jueves",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Aula 103",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS31-Único",
+      "dia": "Viernes",
+      "inicio": "16:00",
+      "fin": "17:00",
+      "aula": "Aula 103",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS42-A",
+      "dia": "Lunes",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Lab. 208",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS42-A",
+      "dia": "Miércoles",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Lab. 303",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS42-A",
+      "dia": "Viernes",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Lab. 305",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS42-B",
+      "dia": "Lunes",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Lab. 303",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS42-B",
+      "dia": "Miércoles",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Lab. 401",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS42-B",
+      "dia": "Viernes",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Aula 103",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS43-Único",
+      "dia": "Martes",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Lab. 303",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS43-Único",
+      "dia": "Jueves",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Lab. 303",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS43-Único",
+      "dia": "Viernes",
+      "inicio": "16:00",
+      "fin": "17:00",
+      "aula": "Lab. 303",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS41-A",
+      "dia": "Lunes",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 401",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS41-A",
+      "dia": "Miércoles",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Aula 103",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS41-A",
+      "dia": "Viernes",
+      "inicio": "17:00",
+      "fin": "18:00",
+      "aula": "Aula 104",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS41-B",
+      "dia": "Lunes",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Aula 103",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS41-B",
+      "dia": "Miércoles",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 303",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS41-B",
+      "dia": "Viernes",
+      "inicio": "17:00",
+      "fin": "18:00",
+      "aula": "Aula 105",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS46-A",
+      "dia": "Martes",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 207",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS46-A",
+      "dia": "Jueves",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 303",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS46-B",
+      "dia": "Martes",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 305",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS46-B",
+      "dia": "Jueves",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 303",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS45-A",
+      "dia": "Lunes",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Lab. 206",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS45-A",
+      "dia": "Miércoles",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Lab. 206",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS45-A",
+      "dia": "Viernes",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Lab. 206",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS45-B",
+      "dia": "Lunes",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Lab. 306",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS45-B",
+      "dia": "Miércoles",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Lab. 306",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS45-B",
+      "dia": "Viernes",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Lab. 306",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS44-A",
+      "dia": "Martes",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Lab. 305",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS44-A",
+      "dia": "Jueves",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Lab. 305",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS44-B",
+      "dia": "Martes",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Lab. 306",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS44-B",
+      "dia": "Jueves",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Lab. 305",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG21-Único",
+      "dia": "Lunes",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Aula 105",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG21-Único",
+      "dia": "Miércoles",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Aula 105",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AGG21-Único",
+      "dia": "Viernes",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Aula 105",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS53-A",
+      "dia": "Martes",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Lab. 207",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS53-A",
+      "dia": "Jueves",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Lab. 207",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS53-B",
+      "dia": "Martes",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Lab. 206",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS53-B",
+      "dia": "Jueves",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Lab. 206",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS52-A",
+      "dia": "Lunes",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Aula 103",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS52-A",
+      "dia": "Miércoles",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Lab. 206",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS52-A",
+      "dia": "Viernes",
+      "inicio": "09:00",
+      "fin": "10:00",
+      "aula": "Lab. 207",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS52-B",
+      "dia": "Lunes",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Lab. 206",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS52-B",
+      "dia": "Miércoles",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Aula 103",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS52-B",
+      "dia": "Viernes",
+      "inicio": "09:00",
+      "fin": "10:00",
+      "aula": "Aula 103",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS55-A",
+      "dia": "Martes",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Aula 103",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS55-A",
+      "dia": "Jueves",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Lab. 303",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS55-A",
+      "dia": "Viernes",
+      "inicio": "10:00",
+      "fin": "11:00",
+      "aula": "Lab. 401",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS55-B",
+      "dia": "Martes",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Lab. 303",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS55-B",
+      "dia": "Jueves",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Lab. 401",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS55-B",
+      "dia": "Viernes",
+      "inicio": "10:00",
+      "fin": "11:00",
+      "aula": "Lab. 303",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS54-A",
+      "dia": "Lunes",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "Aula 104",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS54-A",
+      "dia": "Miércoles",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "Lab. 305",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS54-A",
+      "dia": "Viernes",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "Aula 105",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS54-B",
+      "dia": "Lunes",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "Aula 105",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS54-B",
+      "dia": "Miércoles",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "Aula 105",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS54-B",
+      "dia": "Viernes",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "Lab. 306",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS51-A",
+      "dia": "Martes",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Aula 103",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS51-A",
+      "dia": "Jueves",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 206",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS51-A",
+      "dia": "Viernes",
+      "inicio": "16:00",
+      "fin": "17:00",
+      "aula": "Lab. 206",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS51-B",
+      "dia": "Martes",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 206",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS51-B",
+      "dia": "Jueves",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 401",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS51-B",
+      "dia": "Viernes",
+      "inicio": "16:00",
+      "fin": "17:00",
+      "aula": "Lab. 207",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS65-A",
+      "dia": "Lunes",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Lab. 206",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS65-A",
+      "dia": "Miércoles",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Lab. 206",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS65-A",
+      "dia": "Viernes",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Lab. 206",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS65-B",
+      "dia": "Lunes",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Lab. 305",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS65-B",
+      "dia": "Miércoles",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Lab. 305",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS65-B",
+      "dia": "Viernes",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Lab. 401",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS62-Único",
+      "dia": "Lunes",
+      "inicio": "19:00",
+      "fin": "20:00",
+      "aula": "Aula 104",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS62-Único",
+      "dia": "Martes",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Lab. 206",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS62-Único",
+      "dia": "Jueves",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Aula 103",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS66-Único",
+      "dia": "Lunes",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 208",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS66-Único",
+      "dia": "Miércoles",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 208",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS66-Único",
+      "dia": "Viernes",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 208",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS61-Único",
+      "dia": "Lunes",
+      "inicio": "18:00",
+      "fin": "19:00",
+      "aula": "Aula 104",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS61-Único",
+      "dia": "Martes",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Aula 104",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS61-Único",
+      "dia": "Jueves",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Aula 104",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS64-Único",
+      "dia": "Martes",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Lab. 207",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS64-Único",
+      "dia": "Jueves",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Lab. 207",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS63-A",
+      "dia": "Miércoles",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Lab. 304",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS63-A",
+      "dia": "Viernes",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Lab. 304",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS63-B",
+      "dia": "Miércoles",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Lab. 305",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS63-B",
+      "dia": "Viernes",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Lab. 208",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS75-A",
+      "dia": "Lunes",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Lab. 305",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS75-A",
+      "dia": "Miércoles",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Lab. 304",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS75-A",
+      "dia": "Viernes",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Lab. 305",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS75-B",
+      "dia": "Lunes",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Lab. 304",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS75-B",
+      "dia": "Miércoles",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Lab. 306",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS75-B",
+      "dia": "Viernes",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Lab. 304",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS76-A",
+      "dia": "Martes",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Lab. 303",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS76-A",
+      "dia": "Jueves",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Lab. 303",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS77-B",
+      "dia": "Martes",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Lab. 208",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS77-B",
+      "dia": "Jueves",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Lab. 208",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS73-A",
+      "dia": "Lunes",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Lab. 305",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS73-A",
+      "dia": "Miércoles",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Lab. 305",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS73-A",
+      "dia": "Viernes",
+      "inicio": "10:00",
+      "fin": "11:00",
+      "aula": "Lab. 305",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS73-B",
+      "dia": "Lunes",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Lab. 401",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS73-B",
+      "dia": "Miércoles",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Lab. 401",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS73-B",
+      "dia": "Viernes",
+      "inicio": "10:00",
+      "fin": "11:00",
+      "aula": "Lab. 401",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS74-A",
+      "dia": "Martes",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Lab. 305",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS74-A",
+      "dia": "Jueves",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Lab. 305",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS74-A",
+      "dia": "Viernes",
+      "inicio": "09:00",
+      "fin": "10:00",
+      "aula": "Lab. 305",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS74-B",
+      "dia": "Martes",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Lab. 304",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS74-B",
+      "dia": "Jueves",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Lab. 304",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS74-B",
+      "dia": "Viernes",
+      "inicio": "09:00",
+      "fin": "10:00",
+      "aula": "Lab. 304",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS72-A",
+      "dia": "Lunes",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "Lab. 305",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS72-A",
+      "dia": "Miércoles",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "Lab. 303",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS72-A",
+      "dia": "Viernes",
+      "inicio": "11:00",
+      "fin": "12:00",
+      "aula": "Lab. 305",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS72-B",
+      "dia": "Lunes",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "Lab. 303",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS72-B",
+      "dia": "Miércoles",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "Aula 103",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS72-B",
+      "dia": "Viernes",
+      "inicio": "11:00",
+      "fin": "12:00",
+      "aula": "Lab. 304",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS71-A",
+      "dia": "Lunes",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Aula 104",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS71-A",
+      "dia": "Miércoles",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Aula 104",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS71-A",
+      "dia": "Viernes",
+      "inicio": "16:00",
+      "fin": "17:00",
+      "aula": "Lab. 304",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS71-B",
+      "dia": "Lunes",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Aula 105",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS71-B",
+      "dia": "Miércoles",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Aula 105",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS71-B",
+      "dia": "Viernes",
+      "inicio": "16:00",
+      "fin": "17:00",
+      "aula": "Lab. 404",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS86-Único",
+      "dia": "Lunes",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Lab. 304",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS86-Único",
+      "dia": "Miércoles",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Lab. 104",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS87-A",
+      "dia": "Lunes",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Aula 103",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS87-A",
+      "dia": "Miércoles",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Lab. 206",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS87-B",
+      "dia": "Lunes",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Lab. 401",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS87-B",
+      "dia": "Miércoles",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Lab. 304",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS82-A",
+      "dia": "Martes",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Lab. 304",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS82-A",
+      "dia": "Jueves",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Lab. 304",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS82-A",
+      "dia": "Viernes",
+      "inicio": "14:00",
+      "fin": "15:00",
+      "aula": "Lab. 304",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS82-B",
+      "dia": "Martes",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Lab. 305",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS82-B",
+      "dia": "Jueves",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Lab. 305",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS82-B",
+      "dia": "Viernes",
+      "inicio": "14:00",
+      "fin": "15:00",
+      "aula": "Aula 104",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS82-C",
+      "dia": "Martes",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Lab. 401",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS82-C",
+      "dia": "Jueves",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Lab. 401",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS82-C",
+      "dia": "Viernes",
+      "inicio": "14:00",
+      "fin": "15:00",
+      "aula": "Lab. 303",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS81-A",
+      "dia": "Martes",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 208",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS81-A",
+      "dia": "Jueves",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 208",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS81-A",
+      "dia": "Viernes",
+      "inicio": "15:00",
+      "fin": "16:00",
+      "aula": "Lab. 207",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS81-B",
+      "dia": "Martes",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 304",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS81-B",
+      "dia": "Jueves",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 304",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS81-B",
+      "dia": "Viernes",
+      "inicio": "15:00",
+      "fin": "16:00",
+      "aula": "Lab. 304",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS85-A",
+      "dia": "Lunes",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 305",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS85-A",
+      "dia": "Miércoles",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 305",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS85-A",
+      "dia": "Viernes",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 305",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS85-B",
+      "dia": "Lunes",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 306",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS85-B",
+      "dia": "Miércoles",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 306",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS85-B",
+      "dia": "Viernes",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 306",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS83-A",
+      "dia": "Lunes",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Lab. 303",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS83-A",
+      "dia": "Miércoles",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Lab. 401",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS83-A",
+      "dia": "Viernes",
+      "inicio": "18:00",
+      "fin": "19:00",
+      "aula": "Lab. 401",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS83-B",
+      "dia": "Lunes",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Lab. 304",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS83-B",
+      "dia": "Miércoles",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Lab. 303",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS83-B",
+      "dia": "Viernes",
+      "inicio": "18:00",
+      "fin": "19:00",
+      "aula": "Lab. 303",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS84-A",
+      "dia": "Martes",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Lab. 206",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS84-A",
+      "dia": "Jueves",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Lab. 206",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS84-A",
+      "dia": "Viernes",
+      "inicio": "19:00",
+      "fin": "20:00",
+      "aula": "Lab. 401",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS84-B",
+      "dia": "Martes",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Lab. 208",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS84-B",
+      "dia": "Jueves",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Lab. 208",
+      "estado": "Programada"
+    },
+    {
+      "curso": "AIS84-B",
+      "dia": "Viernes",
+      "inicio": "19:00",
+      "fin": "20:00",
+      "aula": "Lab. 303",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA904-Único",
+      "dia": "Lunes",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Lab. 206",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA904-Único",
+      "dia": "Miércoles",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Lab. 206",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA904-Único",
+      "dia": "Viernes",
+      "inicio": "09:00",
+      "fin": "10:00",
+      "aula": "Lab. 306",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA903-Único",
+      "dia": "Martes",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Lab. 306",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA903-Único",
+      "dia": "Jueves",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Lab. 306",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA903-Único",
+      "dia": "Viernes",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Lab. 401",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA902-A",
+      "dia": "Lunes",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Lab. 306",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA902-A",
+      "dia": "Miércoles",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Lab. 306",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA902-A",
+      "dia": "Viernes",
+      "inicio": "11:00",
+      "fin": "12:00",
+      "aula": "Lab. 401",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA902-B",
+      "dia": "Lunes",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Lab. 304",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA902-B",
+      "dia": "Miércoles",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Lab. 304",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA902-B",
+      "dia": "Viernes",
+      "inicio": "11:00",
+      "fin": "12:00",
+      "aula": "Lab. 206",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA901-Único",
+      "dia": "Martes",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Lab. 306",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA901-Único",
+      "dia": "Jueves",
+      "inicio": "09:00",
+      "fin": "11:00",
+      "aula": "Lab. 306",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA901-Único",
+      "dia": "Viernes",
+      "inicio": "10:00",
+      "fin": "11:00",
+      "aula": "Lab. 306",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISAE05-Único",
+      "dia": "Lunes",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "Lab. 206",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISAE05-Único",
+      "dia": "Miércoles",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "Lab. 206",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISAE06-Único",
+      "dia": "Lunes",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "Lab. 304",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISAE06-Único",
+      "dia": "Miércoles",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "Lab. 304",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA905-A",
+      "dia": "Martes",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Lab. 401",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA905-A",
+      "dia": "Jueves",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Aula 103",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA905-A",
+      "dia": "Viernes",
+      "inicio": "17:00",
+      "fin": "18:00",
+      "aula": "Lab. 401",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA905-B",
+      "dia": "Martes",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Aula 103",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA905-B",
+      "dia": "Jueves",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Lab. 401",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA905-B",
+      "dia": "Viernes",
+      "inicio": "17:00",
+      "fin": "18:00",
+      "aula": "Aula 103",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA1004-A",
+      "dia": "Lunes",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Aula 105",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA1004-A",
+      "dia": "Martes",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Auditorio",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA1004-A",
+      "dia": "Miércoles",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Aula 105",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA1004-A",
+      "dia": "Viernes",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Lab. 207",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA1004-B",
+      "dia": "Lunes",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Aula 103",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA1004-B",
+      "dia": "Martes",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Lab. 304",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA1004-B",
+      "dia": "Miércoles",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Aula 103",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA1004-B",
+      "dia": "Viernes",
+      "inicio": "07:00",
+      "fin": "09:00",
+      "aula": "Auditorio",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISAE09-Único",
+      "dia": "Lunes",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Lab. 305",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISAE09-Único",
+      "dia": "Miércoles",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Lab. 305",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA1002-Único",
+      "dia": "Martes",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Lab. 306",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA1002-Único",
+      "dia": "Jueves",
+      "inicio": "14:00",
+      "fin": "16:00",
+      "aula": "Lab. 306",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA1002-Único",
+      "dia": "Viernes",
+      "inicio": "14:00",
+      "fin": "15:00",
+      "aula": "Aula 105",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISAE07-Único",
+      "dia": "Lunes",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 303",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISAE07-Único",
+      "dia": "Miércoles",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 401",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISAE08-Único",
+      "dia": "Lunes",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 304",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISAE08-Único",
+      "dia": "Miércoles",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 304",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA1003-Único",
+      "dia": "Martes",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 306",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA1003-Único",
+      "dia": "Jueves",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 306",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA1003-Único",
+      "dia": "Viernes",
+      "inicio": "16:00",
+      "fin": "18:00",
+      "aula": "Lab. 306",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA1001-Único",
+      "dia": "Martes",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Lab. 304",
+      "estado": "Programada"
+    },
+    {
+      "curso": "ISA1001-Único",
+      "dia": "Jueves",
+      "inicio": "18:00",
+      "fin": "20:00",
+      "aula": "Lab. 304",
+      "estado": "Programada"
+    },
+    {
+      "curso": "TUTORIA-1",
+      "dia": "Martes",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "No indicada",
+      "estado": "Programada"
+    },
+    {
+      "curso": "TUTORIA-2",
+      "dia": "Martes",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "No indicada",
+      "estado": "Programada"
+    },
+    {
+      "curso": "TUTORIA-3",
+      "dia": "Martes",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "No indicada",
+      "estado": "Programada"
+    },
+    {
+      "curso": "TUTORIA-4",
+      "dia": "Martes",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "No indicada",
+      "estado": "Programada"
+    },
+    {
+      "curso": "TUTORIA-5",
+      "dia": "Martes",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "No indicada",
+      "estado": "Programada"
+    },
+    {
+      "curso": "TUTORIA-6",
+      "dia": "Martes",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "No indicada",
+      "estado": "Programada"
+    },
+    {
+      "curso": "TUTORIA-7",
+      "dia": "Martes",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "No indicada",
+      "estado": "Programada"
+    },
+    {
+      "curso": "TUTORIA-8",
+      "dia": "Martes",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "No indicada",
+      "estado": "Programada"
+    },
+    {
+      "curso": "TUTORIA-9",
+      "dia": "Martes",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "No indicada",
+      "estado": "Programada"
+    },
+    {
+      "curso": "TUTORIA-10",
+      "dia": "Martes",
+      "inicio": "11:00",
+      "fin": "13:00",
+      "aula": "No indicada",
+      "estado": "Programada"
+    }
+  ],
+  "docentes": [
+    {
+      "id": "d1",
+      "nombre": "Yhon Fuentes Huamán",
+      "correo": "No indicado",
+      "especialidad": "No indicada"
+    },
+    {
+      "id": "d2",
+      "nombre": "Evelyn Naida Luque Ochoa",
+      "correo": "No indicado",
+      "especialidad": "No indicada"
+    },
+    {
+      "id": "d3",
+      "nombre": "Wilson Mamani Rodrigo",
+      "correo": "No indicado",
+      "especialidad": "No indicada"
+    },
+    {
+      "id": "d4",
+      "nombre": "Kevin Arnold Arias Figueroa",
+      "correo": "No indicado",
+      "especialidad": "No indicada"
+    },
+    {
+      "id": "d5",
+      "nombre": "Nora Gladys Echegaray Peña",
+      "correo": "No indicado",
+      "especialidad": "No indicada"
+    },
+    {
+      "id": "d6",
+      "nombre": "Erech Ordoñez Ramos",
+      "correo": "No indicado",
+      "especialidad": "No indicada"
+    },
+    {
+      "id": "d7",
+      "nombre": "Francisco Cari Incahuanaco",
+      "correo": "No indicado",
+      "especialidad": "No indicada"
+    },
+    {
+      "id": "d8",
+      "nombre": "Rafael Ricardo Quispe Merma",
+      "correo": "No indicado",
+      "especialidad": "No indicada"
+    },
+    {
+      "id": "d9",
+      "nombre": "Hesmeralda Rojas Enríquez",
+      "correo": "No indicado",
+      "especialidad": "No indicada"
+    },
+    {
+      "id": "d10",
+      "nombre": "Marleny Peralta Ascue",
+      "correo": "No indicado",
+      "especialidad": "No indicada"
+    },
+    {
+      "id": "d11",
+      "nombre": "Ebert Gómez Aiquipa",
+      "correo": "No indicado",
+      "especialidad": "No indicada"
+    },
+    {
+      "id": "d12",
+      "nombre": "José Luis Merma Aroni",
+      "correo": "No indicado",
+      "especialidad": "No indicada"
+    },
+    {
+      "id": "d13",
+      "nombre": "Eder Mamani Vilca",
+      "correo": "No indicado",
+      "especialidad": "No indicada"
+    },
+    {
+      "id": "d14",
+      "nombre": "Virgilio Martínez Duran",
+      "correo": "No indicado",
+      "especialidad": "No indicada"
+    },
+    {
+      "id": "d15",
+      "nombre": "Ronald Alberto Rentería Ayquipa",
+      "correo": "No indicado",
+      "especialidad": "No indicada"
+    },
+    {
+      "id": "d16",
+      "nombre": "Yonatan Mamani Coaquira",
+      "correo": "No indicado",
+      "especialidad": "No indicada"
+    },
+    {
+      "id": "d17",
+      "nombre": "Mario Aquino Cruz",
+      "correo": "No indicado",
+      "especialidad": "No indicada"
+    },
+    {
+      "id": "d18",
+      "nombre": "Lintol Contreras Salas",
+      "correo": "No indicado",
+      "especialidad": "No indicada"
+    },
+    {
+      "id": "d19",
+      "nombre": "Maryluz Cuentas Toledo",
+      "correo": "No indicado",
+      "especialidad": "No indicada"
+    },
+    {
+      "id": "d20",
+      "nombre": "Manuel Ibarra Cabrera",
+      "correo": "No indicado",
+      "especialidad": "No indicada"
+    }
+  ]
+}
