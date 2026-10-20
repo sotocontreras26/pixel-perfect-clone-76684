@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { CalendarClock, CalendarDays, BookOpen, Users, GraduationCap, LogOut, Clock, MapPin, CheckCircle2, Bell, Search, X, FileText } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { alumnos, cursos, docentes, dias, horarios, normalize, matchesCourse, teacherName, defaultTeacherId, academicSource, type Estado } from "@/lib/sample-data";
+import { alumnos, cursos, docentes, dias, horarios, normalize, matchesCourse, matchesAula, teacherName, defaultTeacherId, academicSource, type Estado } from "@/lib/sample-data";
 
 import horarioPdf from "@/assets/horario-epiis.asset.json";
 
