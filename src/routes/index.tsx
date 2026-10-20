@@ -5,6 +5,9 @@ import {
   Users, BookOpen, ShieldCheck, LogIn, UserCircle, Sun, GraduationCap, Presentation, Menu, X, ChevronDown, MapPin,
 } from "lucide-react";
 import { Reveal } from "@/components/Reveal";
+import { cursos, dias, teacherName, previewSessions, previewCurrent, previewNext } from "@/lib/sample-data";
+const currentCourse = cursos.find(c => c.id === previewCurrent?.curso);
+const nextCourse = cursos.find(c => c.id === previewNext?.curso);
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -88,13 +91,7 @@ function SectionHead({ eyebrow, title, text, light = false }: { eyebrow: string;
   );
 }
 
-const week = [
-  { d: "Lun", c: [["Prog. Web", 1, "bg-primary/15 text-primary"], ["Cálculo II", 3, "bg-accent/25 text-accent-foreground"]] },
-  { d: "Mar", c: [["Base de Datos", 2, "bg-success/15 text-success"]] },
-  { d: "Mié", c: [["Prog. Web", 1, "bg-primary/15 text-primary"], ["Estadística", 2, "bg-navy/10 text-navy"]] },
-  { d: "Jue", c: [["Redes", 0, "bg-accent/25 text-accent-foreground"], ["Base de Datos", 2, "bg-success/15 text-success"]] },
-  { d: "Vie", c: [["Ética", 1, "bg-navy/10 text-navy"]] },
-] as const;
+const week = dias.map(d => ({ d: d.slice(0, 3), c: previewSessions.filter(h => h.dia === d).slice(0, 4).map((h, i) => { const c = cursos.find(c => c.id === h.curso); return [c?.nombre ?? "Tutoría", i, c?.color ?? "bg-muted"] as const; }) }));
 
 function Hero() {
   return (
@@ -130,21 +127,21 @@ function DashboardMock() {
       <div className="overflow-hidden rounded-2xl border border-border bg-card shadow-float">
         <div className="flex items-center justify-between border-b border-border bg-muted/50 px-5 py-3">
           <div className="flex gap-1.5"><span className="h-3 w-3 rounded-full bg-destructive/60" /><span className="h-3 w-3 rounded-full bg-accent" /><span className="h-3 w-3 rounded-full bg-success/70" /></div>
-          <span className="text-xs text-muted-foreground">Lunes · 10:42</span>
+          <span className="text-xs text-muted-foreground">Lunes · 09:42 · Ejemplo EPIIS</span>
         </div>
         <div className="grid gap-4 p-5 sm:grid-cols-2">
           <div className="rounded-xl bg-gradient-navy p-4 text-navy-foreground">
             <p className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-accent"><span className="h-2 w-2 animate-pulse rounded-full bg-accent" />Clase actual</p>
-            <p className="mt-2 font-display text-lg font-semibold">Programación Web</p>
-            <p className="mt-1 text-sm text-navy-foreground/70">Prof. Juan Pérez</p>
-            <div className="mt-3 flex justify-between text-sm"><span className="flex items-center gap-1"><MapPin className="h-3.5 w-3.5" />Lab. 204</span><span>10:00 – 12:00</span></div>
+            <p className="mt-2 font-display text-lg font-semibold">{currentCourse?.nombre}</p>
+            <p className="mt-1 text-sm text-navy-foreground/70">{teacherName(currentCourse?.docente ?? "")}</p>
+            <div className="mt-3 flex justify-between text-sm"><span className="flex items-center gap-1"><MapPin className="h-3.5 w-3.5" />{previewCurrent?.aula}</span><span>{previewCurrent?.inicio} – {previewCurrent?.fin}</span></div>
             <div className="mt-3 h-1.5 rounded-full bg-navy-foreground/15"><div className="h-full w-[35%] rounded-full bg-accent" /></div>
           </div>
           <div className="rounded-xl border border-border p-4">
             <p className="text-xs font-semibold uppercase tracking-wider text-primary">Próxima clase</p>
-            <p className="mt-2 font-display text-lg font-semibold text-navy">Base de Datos</p>
-            <p className="mt-1 text-sm text-muted-foreground">Prof. María Ríos</p>
-            <div className="mt-3 flex justify-between text-sm text-muted-foreground"><span className="flex items-center gap-1"><MapPin className="h-3.5 w-3.5" />Aula 112</span><span>12:00 – 14:00</span></div>
+            <p className="mt-2 font-display text-lg font-semibold text-navy">{nextCourse?.nombre}</p>
+            <p className="mt-1 text-sm text-muted-foreground">{teacherName(nextCourse?.docente ?? "")}</p>
+            <div className="mt-3 flex justify-between text-sm text-muted-foreground"><span className="flex items-center gap-1"><MapPin className="h-3.5 w-3.5" />{previewNext?.aula}</span><span>{previewNext?.inicio} – {previewNext?.fin}</span></div>
           </div>
         </div>
         <div className="px-5 pb-5">
@@ -236,7 +233,7 @@ function Roles() {
 }
 
 function Realtime() {
-  const hours = ["08:00", "10:00", "12:00", "14:00", "16:00"];
+  const hours = ["07:00", "09:00", "11:00", "13:00", "16:00"];
   return (
     <section className="relative overflow-hidden bg-gradient-navy py-24 text-navy-foreground">
       <div className="mx-auto max-w-7xl px-5">
@@ -257,19 +254,19 @@ function Realtime() {
           <Reveal>
             <div className="h-full rounded-2xl bg-card p-6 text-card-foreground shadow-float">
               <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-primary"><span className="h-2 w-2 animate-pulse rounded-full bg-success" />Clase actual</p>
-              <p className="mt-3 font-display text-2xl font-semibold text-navy">Programación Web</p>
+              <p className="mt-3 font-display text-2xl font-semibold text-navy">{currentCourse?.nombre}</p>
               <div className="mt-4 space-y-1.5 text-sm text-muted-foreground">
-                <p className="flex items-center gap-2"><UserCircle className="h-4 w-4" />Profesor: Juan Pérez</p>
-                <p className="flex items-center gap-2"><MapPin className="h-4 w-4" />Aula: Lab. 204</p>
-                <p className="flex items-center gap-2"><Clock className="h-4 w-4" />10:00 – 12:00</p>
+                <p className="flex items-center gap-2"><UserCircle className="h-4 w-4" />Docente: {teacherName(currentCourse?.docente ?? "")}</p>
+                <p className="flex items-center gap-2"><MapPin className="h-4 w-4" />Aula: {previewCurrent?.aula}</p>
+                <p className="flex items-center gap-2"><Clock className="h-4 w-4" />{previewCurrent?.inicio} – {previewCurrent?.fin}</p>
               </div>
             </div>
           </Reveal>
           <Reveal delay={120}>
             <div className="flex h-full flex-col justify-center rounded-2xl border border-navy-foreground/15 bg-navy-foreground/5 p-6">
               <p className="text-xs font-bold uppercase tracking-widest text-accent">Próxima clase</p>
-              <p className="mt-3 font-display text-xl font-semibold">Base de Datos</p>
-              <p className="mt-2 text-sm text-navy-foreground/70">12:00 – 14:00</p>
+              <p className="mt-3 font-display text-xl font-semibold">{nextCourse?.nombre}</p>
+              <p className="mt-2 text-sm text-navy-foreground/70">{previewNext?.inicio} – {previewNext?.fin}</p>
             </div>
           </Reveal>
         </div>
@@ -292,11 +289,11 @@ function Notifications() {
             <div className="flex items-start gap-4">
               <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-accent/25 text-accent-foreground"><Bell className="h-5 w-5" /></span>
               <div className="flex-1">
-                <div className="flex items-center justify-between"><p className="font-semibold text-navy">Clase suspendida</p><span className="text-xs text-muted-foreground">Hace 5 min</span></div>
-                <p className="mt-1 font-display text-lg font-semibold text-primary">Programación Web</p>
-                <p className="mt-2 text-sm text-muted-foreground">La clase programada para hoy de 10:00 a 12:00 ha sido suspendida.</p>
-                <p className="mt-2 text-sm"><span className="font-semibold text-navy">Motivo:</span> <span className="text-muted-foreground">Actividad institucional.</span></p>
-                <button className="mt-5 rounded-lg bg-navy px-4 py-2 text-sm font-semibold text-navy-foreground transition hover:bg-navy/90">Ver detalles</button>
+                <div className="flex items-center justify-between"><p className="font-semibold text-navy">Horario tentativo</p><span className="text-xs text-muted-foreground">2026-II</span></div>
+                <p className="mt-1 font-display text-lg font-semibold text-primary">{currentCourse?.nombre}</p>
+                <p className="mt-2 text-sm text-muted-foreground">{previewCurrent?.dia} · {previewCurrent?.inicio} – {previewCurrent?.fin} · {previewCurrent?.aula}</p>
+                <p className="mt-2 text-sm"><span className="font-semibold text-navy">Fuente:</span> <span className="text-muted-foreground">Horario EPIIS · UNAMBA.</span></p>
+                <Link to="/demo" className="mt-5 inline-flex rounded-lg bg-navy px-4 py-2 text-sm font-semibold text-navy-foreground">Ver horario</Link>
               </div>
             </div>
           </div>
@@ -307,7 +304,7 @@ function Notifications() {
 }
 
 function MiniSchedule({ rows = 3 }: { rows?: number }) {
-  const items = [["Prog. Web", "10:00", "bg-primary"], ["Base de Datos", "12:00", "bg-success"], ["Cálculo II", "14:00", "bg-accent"], ["Redes", "16:00", "bg-navy"]];
+  const items = previewSessions.filter(h => h.dia === "Lunes").map(h => [cursos.find(c => c.id === h.curso)?.nombre ?? "Tutoría", h.inicio, "bg-primary"]);
   return (
     <div className="space-y-2">
       {items.slice(0, rows).map(([n, h, c]) => (
@@ -330,7 +327,7 @@ function Devices() {
           <div className="text-center">
             <div className="w-72 rounded-xl border-[6px] border-navy bg-card p-3 shadow-float sm:w-96">
               <div className="grid grid-cols-[1fr_1.5fr] gap-3">
-                <div className="rounded-md bg-gradient-navy p-2 text-navy-foreground"><p className="text-[9px] font-bold text-accent">AHORA</p><p className="text-xs font-semibold">Prog. Web</p><p className="text-[10px] opacity-70">Lab. 204</p></div>
+                <div className="rounded-md bg-gradient-navy p-2 text-navy-foreground"><p className="text-[9px] font-bold text-accent">AHORA</p><p className="text-xs font-semibold">{currentCourse?.nombre}</p><p className="text-[10px] opacity-70">{previewCurrent?.aula}</p></div>
                 <MiniSchedule rows={4} />
               </div>
             </div>
