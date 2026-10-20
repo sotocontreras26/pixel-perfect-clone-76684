@@ -50,7 +50,7 @@ function Login() {
           <p className="text-sm text-muted-foreground">El acceso con cuentas reales todavía no está habilitado.</p>
           <div className="border-t border-border pt-5">
             <h3 className="font-semibold">Ver ejemplos por perfil</h3>
-            <p className="mt-1 text-sm text-muted-foreground">Datos ficticios · No necesitas correo ni contraseña.</p>
+            <p className="mt-1 text-sm text-muted-foreground">Horario EPIIS 2026-II · Cuentas de ejemplo sin contraseña.</p>
             <div className="mt-3 grid gap-2">
               {([['estudiante', 'Estudiante'], ['docente', 'Docente'], ['administrador', 'Administrador']] as const).map(([rol, label]) => (
                 <Button key={rol} asChild variant="outline" className="h-11 justify-between">
