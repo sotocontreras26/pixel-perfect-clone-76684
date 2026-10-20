@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { CalendarClock, CalendarDays, BookOpen, Users, GraduationCap, LogOut, Clock, MapPin, CheckCircle2, Bell, Search, X, FileText } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { alumnos, cursos, docentes, dias, horarios, normalize, matchesCourse, teacherName, defaultTeacherId, academicSource, type Estado } from "@/lib/sample-data";
+import { alumnos, cursos, docentes, dias, horarios, normalize, matchesCourse, matchesAula, teacherName, defaultTeacherId, academicSource, type Estado } from "@/lib/sample-data";
 
 import horarioPdf from "@/assets/horario-epiis.asset.json";
 
@@ -50,7 +50,7 @@ function Workspace({ role }: { role: Role }) {
   const selectedCourses = cursos.filter(c => (cycle === "todos" || String(c.ciclo) === cycle) && (group === "todos" || c.grupo === group || c.grupo === "Único") && (role !== "docente" || c.docente === teacher));
   const visibleSessions = sessions.filter(h => selectedCourses.some(c => c.id === h.curso));
   const matchingCourses = selectedCourses.filter(c => matchesCourse(c, search, searchBy));
-  const filteredSessions = visibleSessions.filter(h => matchingCourses.some(c => c.id === h.curso));
+  const filteredSessions = visibleSessions.filter(h => matchingCourses.some(c => c.id === h.curso) && (searchBy !== "aula" || !search || matchesAula(h, search)));
   const activeName = role === "docente" ? teacherName(teacher) : profile.name;
   const tabs = role === "administrador" ? ["Horario", "Cursos", "Docentes", "Alumnos"] : role === "docente" ? ["Horario", "Cursos", "Alumnos"] : ["Horario", "Cursos"];
   const icons = { Horario: CalendarDays, Cursos: BookOpen, Docentes: Users, Alumnos: GraduationCap };
@@ -94,8 +94,8 @@ function Workspace({ role }: { role: Role }) {
           <p className="mb-5 text-xs text-muted-foreground">Horario tentativo del 18 de agosto de 2026. Los docentes no señalados en el PDF figuran como no indicados. Alumnos y cuentas: ejemplos ficticios.</p>
           {notice && <p role="status" className="mb-4 flex items-start gap-2 rounded-md bg-success/10 p-3 text-sm text-success"><CheckCircle2 className="h-4 w-4 shrink-0" />{notice}</p>}
           {(tab === "Horario" || tab === "Cursos") && <div className="mb-6 flex flex-wrap items-end gap-3 border-y border-border bg-secondary/40 py-4">
-            <label className="min-w-0 flex-1 basis-64"><span className="mb-2 block text-sm font-semibold">Buscar curso o docente</span><div className="relative"><Search className="absolute left-3 top-3 h-4 w-4 text-primary" /><input type="search" aria-label="Buscar curso o docente" placeholder="Nombre del curso o del docente…" value={search} onChange={e => setSearch(e.target.value)} className="h-10 w-full rounded-md border border-input bg-card pl-10 pr-3 text-sm outline-none focus:ring-2 focus:ring-ring" /></div></label>
-            <label><span className="mb-2 block text-sm font-medium">Buscar por</span><select aria-label="Buscar por" value={searchBy} onChange={e => setSearchBy(e.target.value)} className="h-10 rounded-md border border-input bg-card px-3 text-sm"><option value="todos">Curso o docente</option><option value="curso">Nombre del curso</option><option value="docente">Nombre del docente</option></select></label>
+            <label className="min-w-0 flex-1 basis-64"><span className="mb-2 block text-sm font-semibold">Buscar por curso, docente o laboratorio</span><div className="relative"><Search className="absolute left-3 top-3 h-4 w-4 text-primary" /><input type="search" aria-label="Buscar por curso, docente o laboratorio" placeholder="Curso, docente o laboratorio (p. ej. Lab. 207)…" value={search} onChange={e => setSearch(e.target.value)} className="h-10 w-full rounded-md border border-input bg-card pl-10 pr-3 text-sm outline-none focus:ring-2 focus:ring-ring" /></div></label>
+            <label><span className="mb-2 block text-sm font-medium">Buscar por</span><select aria-label="Buscar por" value={searchBy} onChange={e => setSearchBy(e.target.value)} className="h-10 rounded-md border border-input bg-card px-3 text-sm"><option value="todos">Curso, docente o laboratorio</option><option value="curso">Nombre del curso</option><option value="docente">Nombre del docente</option><option value="aula">Laboratorio o aula</option></select></label>
             {search && <Button variant="outline" size="icon" aria-label="Limpiar búsqueda" title="Limpiar búsqueda" className="h-10 w-10" onClick={() => setSearch("")}><X /></Button>}
             {search && <p role="status" className="w-full text-sm text-muted-foreground">{matchingCourses.length} {matchingCourses.length === 1 ? "curso encontrado" : "cursos encontrados"}</p>}
           </div>}

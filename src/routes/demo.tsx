@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import horarioPdf from "@/assets/horario-epiis.asset.json";
 import { useState } from "react";
 import { ArrowLeft, CalendarClock, FileText } from "lucide-react";
-import { alumnos, cursos, dias, docentes, horarios, teacherName, matchesCourse } from "@/lib/sample-data";
+import { alumnos, cursos, dias, docentes, horarios, teacherName, matchesCourse, matchesAula } from "@/lib/sample-data";
 
 export const Route = createFileRoute("/demo")({
   head: () => ({
@@ -28,7 +28,8 @@ function Demo() {
   const [cycle, setCycle] = useState("5");
   const [group, setGroup] = useState("A");
   const [search, setSearch] = useState("");
-  const matching = cursos.filter(c => (cycle === "todos" || String(c.ciclo) === cycle) && (group === "todos" || c.grupo === group || c.grupo === "Único") && matchesCourse(c, search));
+  const [searchBy, setSearchBy] = useState("todos");
+  const matching = cursos.filter(c => (cycle === "todos" || String(c.ciclo) === cycle) && (group === "todos" || c.grupo === group || c.grupo === "Único") && matchesCourse(c, search, searchBy));
   return (
     <div className="min-h-screen bg-secondary/40">
       <header className="bg-gradient-navy text-navy-foreground">
@@ -43,7 +44,8 @@ function Demo() {
       </header>
       <main className="mx-auto max-w-7xl px-5 py-8">
         <div className="mb-6 flex flex-wrap items-end gap-3">
-          <label className="min-w-0 flex-1 basis-60"><span className="mb-1 block text-sm font-semibold">Buscar curso o docente</span><input aria-label="Buscar curso o docente" type="search" value={search} onChange={e => setSearch(e.target.value)} className="h-10 w-full rounded-md border border-input bg-card px-3" /></label>
+          <label className="min-w-0 flex-1 basis-60"><span className="mb-1 block text-sm font-semibold">Buscar por curso, docente o laboratorio</span><input aria-label="Buscar por curso, docente o laboratorio" type="search" placeholder="Curso, docente o laboratorio (p. ej. Lab. 207)…" value={search} onChange={e => setSearch(e.target.value)} className="h-10 w-full rounded-md border border-input bg-card px-3" /></label>
+          <label><span className="mb-1 block text-sm font-semibold">Buscar por</span><select aria-label="Buscar por" value={searchBy} onChange={e => setSearchBy(e.target.value)} className="h-10 rounded-md border border-input bg-card px-3"><option value="todos">Curso, docente o laboratorio</option><option value="curso">Nombre del curso</option><option value="docente">Nombre del docente</option><option value="aula">Laboratorio o aula</option></select></label>
           <label><span className="mb-1 block text-sm font-semibold">Ciclo</span><select aria-label="Ciclo académico" value={cycle} onChange={e => setCycle(e.target.value)} className="h-10 rounded-md border border-input bg-card px-3"><option value="todos">Todos</option>{Array.from({length:10}, (_, i) => <option key={i} value={i+1}>{i+1}</option>)}</select></label>
           <label><span className="mb-1 block text-sm font-semibold">Grupo</span><select aria-label="Grupo" value={group} onChange={e => setGroup(e.target.value)} className="h-10 rounded-md border border-input bg-card px-3"><option value="todos">Todos</option>{["A", "B", "C"].map(g => <option key={g}>{g}</option>)}</select></label>
           <Button asChild variant="outline"><a href={horarioPdf.url} target="_blank" rel="noopener noreferrer"><FileText />PDF original</a></Button>
@@ -61,7 +63,7 @@ function Demo() {
               <div key={d} className="rounded-lg border border-border bg-card p-4 shadow-card">
                 <p className="mb-3 font-display font-semibold text-navy">{d}</p>
                 <div className="space-y-2">
-                  {horarios.filter((h) => h.dia === d && matching.some(c => c.id === h.curso)).sort((a, b) => a.inicio.localeCompare(b.inicio)).map((h, i) => {
+                  {horarios.filter((h) => h.dia === d && matching.some(c => c.id === h.curso) && (searchBy !== "aula" || !search || matchesAula(h, search))).sort((a, b) => a.inicio.localeCompare(b.inicio)).map((h, i) => {
                     const c = curso(h.curso);
                     if (!c) return null;
                     return (

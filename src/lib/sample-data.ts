@@ -10,9 +10,15 @@ export const horarios: Horario[] = data.horarios.map(h => ({ ...h, dia: dias.fin
 export const academicSource = { semestre: "2026-II", institucion: "UNAMBA", escuela: "Ingeniería Informática y Sistemas", tipo: "Horario tentativo", fecha: "18 de agosto de 2026" };
 export const normalize = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
 export function teacherName(id: string) { return docentes.find(d => d.id === id)?.nombre ?? "Docente no indicado"; }
+export function matchesAula(h: Horario, search: string) {
+  return normalize(h.aula).includes(normalize(search));
+}
 export function matchesCourse(c: (typeof cursos)[number], search: string, by = "todos") {
+  const q = normalize(search);
+  if (!q) return true;
+  if (by === "aula") return horarios.some(h => h.curso === c.id && matchesAula(h, q));
   const text = by === "docente" ? teacherName(c.docente) : by === "curso" ? `${c.nombre} ${c.codigo}` : `${c.nombre} ${c.codigo} ${teacherName(c.docente)}`;
-  return normalize(text).includes(normalize(search));
+  return normalize(text).includes(q) || (by === "todos" && horarios.some(h => h.curso === c.id && matchesAula(h, q)));
 }
 export const defaultTeacherId = docentes.find(d => d.nombre === "Rafael Ricardo Quispe Merma")?.id ?? "";
 export const previewSessions = horarios.filter(h => cursos.some(c => c.id === h.curso && c.ciclo === 5 && (c.grupo === "A" || c.grupo === "Único")));
