@@ -4,6 +4,7 @@ import {
   CalendarClock, Clock, ListOrdered, CalendarDays, Info, Check, Bell, Monitor, Smartphone, Tablet,
   Users, BookOpen, ShieldCheck, LogIn, UserCircle, Sun, GraduationCap, Presentation, Menu, X, ChevronDown, MapPin,
 } from "lucide-react";
+import { AccountLink } from "@/components/AccountSession";
 import { Reveal } from "@/components/Reveal";
 import { cursos, dias, teacherName, previewSessions, previewCurrent, previewNext } from "@/lib/sample-data";
 const currentCourse = cursos.find(c => c.id === previewCurrent?.curso);
@@ -67,14 +68,14 @@ function Navbar() {
           {nav.map(([l, h]) => <a key={h} href={h} className="text-sm font-medium text-muted-foreground transition hover:text-primary">{l}</a>)}
         </nav>
         <div className="flex items-center gap-2">
-          <Link to="/login" className="hidden rounded-lg bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground transition hover:bg-primary/90 sm:inline-flex">Iniciar sesión</Link>
+          <AccountLink className="hidden rounded-lg bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground transition hover:bg-primary/90 sm:inline-flex" />
           <button aria-label="Menú" onClick={() => setOpen(!open)} className="rounded-lg p-2 lg:hidden">{open ? <X /> : <Menu />}</button>
         </div>
       </div>
       {open && (
         <div className="border-t border-border bg-background px-5 py-4 lg:hidden">
           {nav.map(([l, h]) => <a key={h} href={h} onClick={() => setOpen(false)} className="block py-2.5 font-medium">{l}</a>)}
-          <Link to="/login" className="mt-3 block rounded-lg bg-primary py-3 text-center font-semibold text-primary-foreground">Iniciar sesión</Link>
+          <AccountLink className="mt-3 block rounded-lg bg-primary py-3 text-center font-semibold text-primary-foreground" />
         </div>
       )}
     </header>
@@ -109,7 +110,7 @@ function Hero() {
             Consulta tu clase actual, revisa tus próximas clases y organiza toda tu semana desde una sola plataforma.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <Link to="/login" className="rounded-xl bg-primary px-6 py-3.5 font-semibold text-primary-foreground shadow-float transition hover:-translate-y-0.5">Iniciar sesión</Link>
+            <AccountLink className="rounded-xl bg-primary px-6 py-3.5 font-semibold text-primary-foreground shadow-float transition hover:-translate-y-0.5" />
             <Link to="/demo" className="rounded-xl border border-border bg-card px-6 py-3.5 font-semibold text-navy transition hover:border-primary/40">Conocer la plataforma</Link>
           </div>
           <p className="mt-8 text-sm text-muted-foreground">Todo lo que necesitas para organizar tu jornada académica, en un solo lugar.</p>
@@ -467,7 +468,7 @@ function Cta() {
           <h2 className="mx-auto max-w-3xl text-3xl font-semibold sm:text-5xl">Empieza a organizar tu jornada académica de una manera más inteligente.</h2>
           <p className="mx-auto mt-5 max-w-xl text-lg text-navy-foreground/70">Todo tu horario, tus clases y la información que necesitas, en un solo lugar.</p>
           <div className="mt-9 flex flex-wrap justify-center gap-3">
-            <Link to="/login" className="rounded-xl bg-accent px-7 py-3.5 font-semibold text-accent-foreground transition hover:-translate-y-0.5">Iniciar sesión</Link>
+            <AccountLink className="rounded-xl bg-accent px-7 py-3.5 font-semibold text-accent-foreground transition hover:-translate-y-0.5" />
             <a href="#caracteristicas" className="rounded-xl border border-navy-foreground/25 px-7 py-3.5 font-semibold transition hover:bg-navy-foreground/10">Conocer más</a>
           </div>
         </div>
@@ -488,7 +489,7 @@ function Footer() {
           {[["Inicio", "#inicio"], ["Características", "#caracteristicas"], ["Cómo funciona", "#como-funciona"], ["Preguntas frecuentes", "#faq"]].map(([l, h]) => (
             <a key={h} href={h} className="text-navy-foreground/70 hover:text-navy-foreground">{l}</a>
           ))}
-          <Link to="/login" className="text-navy-foreground/70 hover:text-navy-foreground">Iniciar sesión</Link>
+          <AccountLink className="text-navy-foreground/70 hover:text-navy-foreground" />
         </nav>
       </div>
       <p className="mx-auto mt-12 max-w-7xl border-t border-navy-foreground/10 px-5 pt-6 text-sm text-navy-foreground/50">© 2026 UniHorario. Todos los derechos reservados.</p>

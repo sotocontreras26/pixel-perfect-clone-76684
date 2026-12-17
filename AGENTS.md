@@ -11,3 +11,5 @@
 
 - Role previews live in a parameterized example route and use sample data with in-memory interactions; this keeps demonstrations separate from real authentication and persisted records.
 - Academic views share a single transcribed EPIIS schedule with course-group identities and source-page references; missing metadata stays unknown to avoid inventing institutional facts.
+
+- Real accounts use Supabase Auth and a client-only pathless authenticated layout; all protected server actions must independently verify their bearer token. Public role examples never grant real permissions.
