@@ -7,5 +7,6 @@
 - [x] Incorporar el PDF EPIIS 2026-II en cursos, docentes, horarios, vistas y búsquedas
 - [x] Verificar fidelidad del horario y búsquedas por perfil
 
-- [ ] Conectar ingreso, registro, recuperación y consulta con cuenta real; verificar acceso y salida
+- [x] Conectar ingreso, registro, recuperación y consulta de estudiante; pruebas de protección y formulario
+- [ ] Verificar ingreso, búsqueda y salida con una cuenta real — espera que el usuario inicie sesión; rechazó crear una cuenta temporal de prueba
 - [ ] Guardar datos de perfil — espera la respuesta pendiente del usuario
