@@ -9,4 +9,4 @@
 
 - [x] Conectar ingreso, registro, recuperación y consulta de estudiante; pruebas de protección y formulario
 - [ ] Verificar ingreso, búsqueda y salida con una cuenta real — espera que el usuario inicie sesión; rechazó crear una cuenta temporal de prueba
-- [ ] Guardar datos de perfil — espera la respuesta pendiente del usuario
+- [ ] Vincular cada cuenta al horario correspondiente — espera el dato académico por cuenta; no guardar perfiles
