@@ -9,4 +9,7 @@
 
 - [x] Conectar ingreso, registro, recuperación y consulta de estudiante; pruebas de protección y formulario
 - [ ] Verificar ingreso, búsqueda y salida con una cuenta real — espera que el usuario inicie sesión; rechazó crear una cuenta temporal de prueba
-- [ ] Vincular cada cuenta al horario correspondiente — espera el dato académico por cuenta; no guardar perfiles
+- [ ] Guardar el código derivado del correo y el tipo estudiante/docente en el perfil, sin inventar datos académicos
+- [ ] Asignar automáticamente el horario según la relación oficial entre código y matrícula/docente — faltan datos de correspondencia
+- [ ] Mostrar un estado claro cuando el código no tenga horario en 2026-II
+- [ ] Verificar la autenticación real con una cuenta existente — no usar ni solicitar contraseñas en el chat
